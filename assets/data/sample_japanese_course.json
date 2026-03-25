@@ -1,0 +1,78 @@
+{
+  "id": "japanese-n5-sample",
+  "name": "日本語 N5 - サンプル",
+  "description": "Duolingo 方式の日語学習コース",
+  "target_language": "ja",
+  "source_language": "en",
+  "level": "N5",
+  "units": [
+    {
+      "id": "unit-1",
+      "title": "ひらがな - 母音",
+      "description": "基本の母音を学びます",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "lesson-1-1",
+          "title": "あ行",
+          "description": "あ、い、う、え お",
+          "estimated_minutes": 5,
+          "questions": [
+            {
+              "id": "q1",
+              "type": "multiple_choice",
+              "question": "Which is 'あ'?",
+              "options": [
+                {"text": "あ", "correct": true},
+                {"text": "い", "correct": false},
+                {"text": "う", "correct": false},
+                {"text": "え", "correct": false}
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "typing",
+              "question": "Type: a",
+              "answer": "あ",
+              "hint": "First hiragana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "title": "基本フレーズ",
+      "description": "日常使う基本のフレーズ",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "lesson-2-1",
+          "title": "挨拶",
+          "description": "こんにちは、ありがとう、さようなら",
+          "estimated_minutes": 7,
+          "questions": [
+            {
+              "id": "q3",
+              "type": "multiple_choice",
+              "question": "What does こんにちは mean?",
+              "options": [
+                {"text": "Hello", "correct": true},
+                {"text": "Goodbye", "correct": false},
+                {"text": "Thank you", "correct": false},
+                {"text": "Sorry", "correct": false}
+              ]
+            },
+            {
+              "id": "q4",
+              "type": "typing",
+              "question": "Type: ありがとう",
+              "answer": "ありがとう",
+              "hint": "Thank you"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
